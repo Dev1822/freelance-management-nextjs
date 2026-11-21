@@ -34,8 +34,7 @@ The application is structured into two complementary layers:
 │   │   │   │   └── [id]/          # GET single, PUT update, DELETE deliverable
 │   │   │   ├── payments/          # GET all, POST payment
 │   │   │   │   └── [id]/          # GET single, PUT update, DELETE payment
-│   │   │   ├── dashboard/         # Aggregated metrics & charts data
-│   │   │   └── seed/              # Reset & seed mock demo data
+│   │   │   └── dashboard/         # Aggregated metrics & charts data
 │   │   ├── clients/               # Client listing, search, add/edit modal
 │   │   │   └── [id]/              # Individual client details & associated projects
 │   │   ├── projects/              # Projects card & table views, filters

@@ -70,9 +70,6 @@ Freelancers and independent consultants juggle multiple clients, overlapping dea
   $$\text{Outstanding Amount} = \text{Project Budget} - \text{Total Payments Received}$$
 - **Project Financial Ledger:** Full audit log of all payments received per project with timestamps and payment methods.
 
-### 7. ⚡ One-Click Demo Data Seeder
-- Built-in **"Seed Sample Data"** action in the top navigation bar and `/api/seed` endpoint that populates real-world enterprise SaaS and e-commerce projects, tasks, deliverables, and payment records for instant review.
-
 ---
 
 ## 🛠️ Technology Stack
@@ -108,8 +105,7 @@ freelance-management-platform/
 │   │   │   │   └── [id]/          # GET single, PUT update, DELETE deliverable
 │   │   │   ├── payments/          # GET all, POST new payment
 │   │   │   │   └── [id]/          # GET single, PUT update, DELETE payment
-│   │   │   ├── dashboard/         # Aggregated KPI stats & charts data
-│   │   │   └── seed/              # Reset & populate demo data
+│   │   │   └── dashboard/         # Aggregated KPI stats & charts data
 │   │   ├── clients/
 │   │   │   ├── page.tsx           # Clients CRM listing & modal
 │   │   │   └── [id]/page.tsx      # Client profile & associated projects
@@ -197,7 +193,7 @@ MONGODB_URI=your_mongodb_atlas_connection_string
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser. Click **"Seed Sample Data"** in the top navigation bar to populate realistic sample clients, projects, tasks, deliverables, and payments.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ### 6. (Optional) Run Dedicated Express Backend
 To run the standalone Express backend server:
@@ -237,7 +233,6 @@ The Express server will start on [http://localhost:5000](http://localhost:5000).
 | `POST` | `/api/payments` | Record a payment (*Advance*, *Milestone*, *Final*) |
 | `PUT` | `/api/payments/:id` | Update payment details |
 | `DELETE` | `/api/payments/:id` | Delete payment record |
-| `POST` | `/api/seed` | Reset database and populate sample clients, projects, tasks, deliverables, and payments |
 
 ---
 

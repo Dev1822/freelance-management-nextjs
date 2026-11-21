@@ -7,7 +7,6 @@ const taskRoutes = require('./routes/taskRoutes');
 const deliverableRoutes = require('./routes/deliverableRoutes');
 const paymentRoutes = require('./routes/paymentRoutes');
 const dashboardRoutes = require('./routes/dashboardRoutes');
-const seedRoutes = require('./routes/seedRoutes');
 
 const app = express();
 
@@ -21,7 +20,6 @@ app.use('/api/tasks', taskRoutes);
 app.use('/api/deliverables', deliverableRoutes);
 app.use('/api/payments', paymentRoutes);
 app.use('/api/dashboard', dashboardRoutes);
-app.use('/api/seed', seedRoutes);
 
 app.get('/', (req, res) => {
   res.send('Freelance Project & Client Management Platform API is running...');
